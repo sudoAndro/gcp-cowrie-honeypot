@@ -1,0 +1,14 @@
+# Laufzeitdaten von Cowrie – gehören nicht ins Repo
+var/
+cowrie-env/
+*.log
+*.json
+*.json.*
+
+# Gefangene Malware niemals einchecken
+downloads/
+
+# Schlüssel und Zugangsdaten
+*.ppk
+*.pem
+id_*
